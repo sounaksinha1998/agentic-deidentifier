@@ -1,0 +1,52 @@
+{
+    "full_name": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Identifies and returns all text segments that **represent person's names** (first and/or last) from the given text content/context."
+    },
+    "email_address": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Identifies and returns all text segments that match the format of valid (must contain '@') **email addresses**."
+    },
+    "phone_number": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of all phone numbers detected in the given text, including those in international formats."
+    },
+    "date_of_birth": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "All text segments that represent a **person's Date of Birth (DOB)**, recognizing common and localized date formats for anonymization."
+    },
+    "address": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of text segments that represent **physical mailing addresses, including street addresses, cities, states, and postal or ZIP codes**."
+    },
+    "national_id_number": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of all text segments that correspond to **government-issued IDs, including Social Security Numbers, Aadhaar, Passport, Driver's License,** or other national identification formats."
+    },
+    "credit_card_number": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of all text segments that represent **credit or debit card numbers**, including those formatted with or without spaces or dashes."
+    },
+    "bank_account_number": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of all text segments representing **bank account or IBAN numbers**, including national and international banking formats."
+    },
+    "ip_address": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of all IP addresses detected in the given text, including both **IPv4 and IPv6** formats."
+    },
+    "organization_name": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "List of all text segments that represent **organization or company names**, including businesses, institutions, and government bodies."
+    }
+}

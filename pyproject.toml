@@ -1,0 +1,46 @@
+[project]
+name = "agentic-deidentifier"
+version = "0.1.0"
+description = "A dynamic AI-powered tool that automatically detects and anonymizes sensitive data in real time, adapting to any data type or context for secure, compliant, and intelligent de-identification."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bs4>=0.0.2",
+    "doc2txt>=1.0.8",
+    "faiss-cpu>=1.12.0",
+    "fpdf>=1.7.2",
+    "google-adk>=1.17.0",
+    "google-cloud-run>=0.11.0",
+    "google-genai>=1.43.0",
+    "google-generativeai>=0.8.5",
+    "huggingface-hub>=0.35.3",
+    "ipykernel>=7.0.0",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.31",
+    "langchain-core>=0.3.79",
+    "langchain-google-genai>=2.0.10",
+    "langchain-huggingface>=0.3.1",
+    "litellm>=1.79.1",
+    "markdown>=3.10",
+    "matplotlib>=3.10.7",
+    "nltk>=3.9.2",
+    "openai>=2.6.1",
+    "pandas>=2.3.3",
+    "pdfkit>=1.0.0",
+    "plotly>=6.3.1",
+    "pydantic>=2.12.1",
+    "pydantic-core>=2.41.3",
+    "pymupdf>=1.26.5",
+    "pypdf>=6.1.1",
+    "python-dotenv>=1.1.1",
+    "rapidfuzz>=3.14.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.1.1",
+    "spacy>=3.8.7",
+    "streamlit>=1.50.0",
+    "streamlit-ace>=0.1.1",
+    "structlog>=25.4.0",
+    "torch>=2.8.0",
+    "transformers>=4.57.0",
+    "weasyprint>=66.0",
+]
